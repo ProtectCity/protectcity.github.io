@@ -28,6 +28,25 @@
 
 配色改 CSS 顶部的 `:root` 变量，主色是 `--o-500`。
 
+## 分享卡片
+
+`assets/og-image.png` 是 1200×630 的社交分享图，源文件是 `assets/og-source.html`。
+改完源文件后重新生成：
+
+```bash
+msedge --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
+  --window-size=1200,630 --screenshot=assets/og-image.png \
+  --virtual-time-budget=3000 "file:///$PWD/assets/og-source.html"
+```
+
+## SEO 相关文件
+
+- `sitemap.xml` — 站点地图
+- `robots.txt` — 允许全站抓取并指向 sitemap
+- `index.html` 头部含 Open Graph、Twitter Card 与 JSON-LD 结构化数据
+
+> 绑定自定义域名后，记得把 `sitemap.xml`、`robots.txt`、`index.html` 里的 `og:url` / `canonical` 中的 `protectcity.github.io` 换成新域名。
+
 ## 部署
 
 推送到 `main` 分支后 GitHub Pages 自动发布：

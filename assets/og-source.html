@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<style>
+  html,body{margin:0;padding:0;width:1200px;height:630px;overflow:hidden}
+  body{
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Inter",system-ui,sans-serif;
+    background:#14100D;color:#F8F3ED;position:relative;
+  }
+  .glow-a{position:absolute;width:760px;height:760px;right:-240px;top:-300px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,107,44,.55),transparent 66%);filter:blur(24px)}
+  .glow-b{position:absolute;width:520px;height:520px;left:-200px;bottom:-240px;border-radius:50%;
+    background:radial-gradient(circle,rgba(63,143,74,.3),transparent 68%);filter:blur(30px)}
+  .grid{position:absolute;inset:0;
+    background-image:linear-gradient(to right,rgba(255,255,255,.055) 1px,transparent 1px),
+                     linear-gradient(to bottom,rgba(255,255,255,.055) 1px,transparent 1px);
+    background-size:60px 60px;
+    mask-image:radial-gradient(ellipse 75% 75% at 30% 40%,#000 10%,transparent 80%);
+    -webkit-mask-image:radial-gradient(ellipse 75% 75% at 30% 40%,#000 10%,transparent 80%)}
+  .inner{position:absolute;inset:0;padding:66px 78px;display:flex;flex-direction:column;box-sizing:border-box}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand .name{font-size:22px;font-weight:800;letter-spacing:.02em}
+  .brand .en{font-size:12.5px;font-weight:600;letter-spacing:.22em;color:rgba(248,243,237,.5);
+    border-left:1px solid rgba(255,255,255,.2);padding-left:14px}
+  .mid{margin-top:auto;margin-bottom:auto}
+  .eyebrow{font-size:14px;font-weight:700;letter-spacing:.3em;color:#FF9455;margin-bottom:26px}
+  h1{margin:0;font-size:126px;line-height:1;letter-spacing:-.03em;font-weight:800;
+    background:linear-gradient(100deg,#FFFFFF 12%,#FFD9BE 48%,#FF8A3D 96%);
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{margin-top:30px;font-size:34px;line-height:1.5;color:rgba(248,243,237,.72);letter-spacing:-.01em}
+  .foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;
+    padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+  .foot .url{font-size:19px;font-weight:600;color:rgba(248,243,237,.85);letter-spacing:.02em}
+  .foot .tags{display:flex;gap:10px}
+  .tag{font-size:14px;padding:7px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.18);
+    color:rgba(248,243,237,.66);letter-spacing:.04em}
+</style>
+</head>
+<body>
+  <div class="glow-a"></div>
+  <div class="glow-b"></div>
+  <div class="grid"></div>
+  <div class="inner">
+    <div class="brand">
+      <svg width="46" height="46" viewBox="0 0 32 32" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#FF9455"/><stop offset="1" stop-color="#E8541A"/>
+          </linearGradient>
+        </defs>
+        <circle cx="16" cy="18" r="11.5" fill="url(#g)"/>
+        <path d="M16 6.5c0-2.2 1.8-3.8 4.2-4.2" stroke="#3F8F4A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+        <path d="M16 18V9.6M16 18l-6.2-3.6M16 18l6.2-3.6M16 18v8" stroke="rgba(255,255,255,.55)" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="name">橙子小镇</span>
+      <span class="en">ORANGECITY</span>
+    </div>
+
+    <div class="mid">
+      <div class="eyebrow">开放社区 · 持续建造中</div>
+      <h1>橙子小镇</h1>
+      <div class="sub">一座由创造者共同建造的小镇</div>
+    </div>
+
+    <div class="foot">
+      <span class="url">protectcity.github.io</span>
+      <div class="tags"><span class="tag">开源协作</span><span class="tag">产品与实验</span><span class="tag">长期主义</span></div>
+    </div>
+  </div>
+</body>
+</html>
