@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://protectcity.github.io/sitemap.xml
+Sitemap: https://oct.chengxidaxia.de5.net/sitemap.xml

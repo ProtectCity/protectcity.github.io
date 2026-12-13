@@ -45,7 +45,8 @@ msedge --headless=new --disable-gpu --hide-scrollbars --force-device-scale-facto
 - `robots.txt` — 允许全站抓取并指向 sitemap
 - `index.html` 头部含 Open Graph、Twitter Card 与 JSON-LD 结构化数据
 
-> 绑定自定义域名后，记得把 `sitemap.xml`、`robots.txt`、`index.html` 里的 `og:url` / `canonical` 中的 `protectcity.github.io` 换成新域名。
+> 站点已绑定自定义域名 `oct.chengxidaxia.de5.net`（仓库根目录的 `CNAME` 文件）。
+> 域名、`canonical`、`og:url`、`og:image`、`sitemap.xml`、`robots.txt` 均已统一为该域名，换域名时需一起改。
 
 ## 部署
 
